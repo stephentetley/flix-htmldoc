@@ -115,11 +115,11 @@ pub mod HtmlDoc {
     def escapeHtml(s: String): String =
         region rc {
             let sb = StringBuilder.empty(rc);
-            String.foldLeft((_, acc) -> escapeHtmlChar(sb, acc), (), s);
+            String.foldLeft((_, acc) -> escapeHtmlChar(acc, sb), (), s);
             StringBuilder.toString(sb)
         }
 
-    def escapeHtmlChar(sb: StringBuilder[r], c: Char): Unit \ r = match c { 
+    def escapeHtmlChar(c: Char, sb: StringBuilder[r]): Unit \ Write[r] = match c { 
         case '<'        => StringBuilder.appendString("&lt;", sb)
         case '>'        => StringBuilder.appendString("&gt;", sb)
         case '&'        => StringBuilder.appendString("&amp;", sb)

@@ -1,3 +1,6 @@
+### v0.8.0
+   Updated to use heap effect annotations.
+
 ### v0.7.0
    Updated to use new package definition.
    

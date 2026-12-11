@@ -1,6 +1,6 @@
 [package]
-version     = "0.7.0"
-flix        = "0.76.2"
+version     = "0.8.0"
+flix        = "0.81.0"
 repository  = "github:stephentetley/flix-htmldoc"
 
 [dependencies]
