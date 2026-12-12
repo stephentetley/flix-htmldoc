@@ -4,6 +4,6 @@ flix        = "0.81.0"
 repository  = "github:stephentetley/flix-htmldoc"
 
 [dependencies]
-"github:stephentetley/flix-rosetree" = { version = "0.4.0", mount = "rt" }
-"github:stephentetley/flix-pretty" = { version = "0.12.0", mount = "pp" }
+"github:stephentetley/flix-rosetree" = { version = "0.5.0", mount = "rt" }
+"github:stephentetley/flix-pretty" = { version = "0.13.0", mount = "pp" }
 
